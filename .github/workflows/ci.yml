@@ -52,7 +52,7 @@ jobs:
 
       # Mismo tag que `panel-builder` en el Containerfile (T053): build
       # local y CI compilan el SPA con el mismo Node.
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           cache: "npm"
@@ -157,7 +157,7 @@ jobs:
       - name: pip-audit (backend deps)
         run: uv run --frozen --with pip-audit pip-audit --skip-editable
 
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           cache: "npm"
